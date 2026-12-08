@@ -1,0 +1,15 @@
+{
+  "name": "esp32-webserial-flasher-console",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser-based ESP32 Web Serial monitor, baud rate selector, AT/command sender, and simulated telemetry console built with HTML5, CSS3, JavaScript, and Vite.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.7"
+  }
+}

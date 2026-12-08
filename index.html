@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ESP32 WebSerial Console</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>ESP32 WebSerial Console</h1>
+        <p class="muted">USB UART Monitor, Command Terminal &amp; Offline Simulator</p>
+      </div>
+      <div class="controls">
+        <select id="baudSelect" aria-label="Baud rate">
+          <option value="115200" selected>115200 baud</option>
+          <option value="9600">9600 baud</option>
+          <option value="230400">230400 baud (LiDAR)</option>
+          <option value="921600">921600 baud</option>
+        </select>
+        <button id="connectBtn" class="btn primary" type="button">Connect USB</button>
+        <button id="simBtn" class="btn" type="button">Run Demo Stream</button>
+        <button id="exportBtn" class="btn" type="button">Download Log</button>
+        <button id="clearBtn" class="btn" type="button">Clear</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="status-bar">
+        <span>Port Status: <strong id="statusText">Disconnected</strong></span>
+        <span>Lines: <strong id="lineCount">0</strong></span>
+      </div>
+
+      <pre id="terminal" class="terminal" aria-live="polite"></pre>
+
+      <form id="cmdForm" class="cmd-bar">
+        <input id="cmdInput" type="text" placeholder="Send serial command (e.g. STATUS, RESET, HELP)..." />
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
