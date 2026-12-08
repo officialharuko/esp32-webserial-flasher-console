@@ -1,6 +1,11 @@
-# ESP32 WebSerial Console
+﻿# ESP32 WebSerial Console
 
 A browser-based **ESP32 / Arduino serial monitor and telemetry terminal** built with **HTML5**, **CSS3**, **JavaScript (Web Serial API)**, and **Vite**, including an offline simulated telemetry stream for testing without hardware attached.
+
+
+## Screenshot
+
+![ESP32 WebSerial Console Screenshot](./docs/screenshot.png)
 
 ## Tech Stack
 
